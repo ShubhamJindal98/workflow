@@ -7,5 +7,5 @@ jobs:
         runs-on: ubuntu-latest
 
         steps:
-            name: Print Message
-            run: echo "Hello, Github actions"
+           - name: Print Message
+             run: echo "Hello, Github actions"
